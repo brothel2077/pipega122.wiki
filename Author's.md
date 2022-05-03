@@ -1,7 +1,8 @@
 # Avtuhov Denis
 * Автухов Денис: +7 (918) 619-97-22;
 * Почта для связи: lakun228@mail.ru;
-* Ссылка на репозиторий [Git](https://github.com/brothel2077)
+* Ссылка на репозиторий [Git](https://github.com/brothel2077);
+* Занимался разработкой: WIKI,Структурой,UseCase,Диаграммой классов.
 # Nikita Kharmats
 * Хармац Никита: +7 (903) 150-13-19;
 * Почта для связи: nikitah2014@yandex.ru;
